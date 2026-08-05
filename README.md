@@ -10,39 +10,15 @@
 
 <br>
 
-<table align="center">
-<tr>
-<td width="55%" valign="top">
+<div align="center">
 
 ### 👋 About me
 
 I'm a blockchain engineer who doesn't marry a chain. Solana when a project needs DeFi mechanics and fast settlement, EVM/Tron when the client's already there. Full-stack when the app needs a face — Android, React, or otherwise.
 
-Currently deep in liquidity design, staking mechanics, and civic tech that doesn't put people to sleep.
+🐧 Fedora Linux, daily driver &nbsp;·&nbsp; 🌱 Studying Uniswap v4's singleton pool architecture &nbsp;·&nbsp; 💬 Ask me about Meteora DLMM, staking reward accumulators, or why your Firebase release build is crashing
 
-- 🌍 Based in Nairobi, Kenya
-- 🐧 Fedora Linux, daily driver
-- 🔭 Currently building three things at once (see below)
-- 🌱 Studying Uniswap v4's singleton pool architecture
-- 💬 Ask me about Meteora DLMM, staking reward accumulators, or why your Firebase release build is crashing
-
-</td>
-<td width="45%" valign="top">
-
-### 🛠️ Currently shipping
-
-**LWC Connect**
-Solana freelance marketplace — Token-2022 utility token, Meteora DLMM liquidity, Android + web clients
-
-**Angaza 2027**
-Kenyan civic awareness platform — election fact-checking, sensitization, 2027 focus
-
-**RaiaKE**
-Next.js 16 / React 19 / Three.js web app, shipping on Vercel
-
-</td>
-</tr>
-</table>
+</div>
 
 <br>
 
