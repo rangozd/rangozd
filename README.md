@@ -24,24 +24,9 @@ Currently deep in liquidity design, staking mechanics, and civic tech that doesn
 - 🐧 Fedora Linux, daily driver
 - 🔭 Currently building three things at once (see below)
 - 🌱 Studying Uniswap v4's singleton pool architecture
-- 💬 Ask me about Meteora DLMM, staking reward accumulators, or why your Firebase release build is crashing
+- 💬 Ask me anything blockchain!
 
 </td>
-<td width="45%" valign="top">
-
-### 🛠️ Currently shipping
-
-**LWC Connect**
-Solana freelance marketplace — Token-2022 utility token, Meteora DLMM liquidity, Android + web clients
-
-**Angaza 2027**
-Kenyan civic awareness platform — election fact-checking, sensitization, 2027 focus
-
-**RaiaKE**
-Next.js 16 / React 19 / Three.js web app, shipping on Vercel
-
-</td>
-</tr>
 </table>
 
 <br>
